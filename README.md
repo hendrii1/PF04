@@ -17,7 +17,7 @@ Latihan pengembangan aplikasi web **Laravel** (`modul4`) yang menerapkan **Contr
 
 ## Tautan & Stack Utama
 
-- **Repository GitHub:** `https://github.com/hendrii1/PF5`
+- **Repository GitHub:** `https://github.com/hendrii1/PF04`
 - **Teknologi:** Laravel, PHP, Blade, Vite, Bootstrap, Bootstrap Icons
 
 ## Komponen & Route Utama
